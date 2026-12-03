@@ -12,7 +12,7 @@ export interface StudentProfile {
   city: string;
 }
 
-// Multiple student data sets used to drive parameterized form submissions
+// Multiple student data sets used
 export const studentDataSets: StudentProfile[] = [
   {
     firstName: 'Maria',
